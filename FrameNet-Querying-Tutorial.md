@@ -94,9 +94,29 @@ You can also view the lexical units associated with a frame:
 `>>> frame.lexicalUnits`  
 `[move.v, go.v, drift.v, glide.v, ...]`  
 `>>> lu = frame.get_lu("move.v")`  
-`>>> lu.pos`  
-`V`
+`>>> lu.status`  
+`Finished_initial`
 
-
+**Note**: By default, the build script does not read in any valence data, and thus the lexical units for a frame only contain shallow information. This data can be accessed on demand, and is covered in the **Querying Valence Data** section.
 
 [See the documentation in src.frames for more ideas on what information you can gather with an individual Frame object.]
+
+### <FrameNet Class> Tools
+
+The FrameNet object (src.framenet) has some useful tools built in as well. The _help_ documentation contains more info, but below is a list of basic sample queries. Note that these queries could be combined or elaborated on to perform more complex queries.
+
+`>>> fn.get_root(frame).name`  
+`Event`  
+`>>> fn.subtype_s("Motion", "Event")`  
+`True`  
+`>>> frame2, frame3 = fn.get_frame("Self_motion"), fn.get_frame("Execute_plan")`  
+`>>> fn.common_supertype(frame2, frame3)`  
+`Intentionally_act`  
+
+You can also retrieve a list of frames from a given lexical unit string, such as:
+
+`>>> frames = fn.get_frames_from_lu("stream.v")`  
+`>>> len(frames)`  
+`2`
+
+
