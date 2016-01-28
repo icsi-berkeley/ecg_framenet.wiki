@@ -63,6 +63,7 @@ The build script will open up an interactive Python shell. From here, you have a
 * fn: A "FrameNet" (src.framenet) object.
 * fnb: A "FramenetBuilder" (src.builder) object.
 
+# Querying Individual Frames 
 The FrameNet object can be used to retrieve information about frames. The most basic command is retrieving a Frame from an input string:
 
 `>>> frame = fn.get_frame("Motion")`  
@@ -78,3 +79,12 @@ Other useful information includes: children, definition, elements, fe_relations,
 
 `>>> frame.parents`  
 `['Event']`
+
+Within a given frame, you can also retrieve a specific FrameElement object (src.frames) by passing in its name:
+
+`>>> fe = frame.get_element("Goal")`
+
+The FrameElement object has some useful information of its own, including which FEs it requires and which it excludes. In this case, the 'Goal' FE excludes the 'Area' FE:
+
+`>>> fe.excludes`  
+`['Area']`
