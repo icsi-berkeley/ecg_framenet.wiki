@@ -1,4 +1,14 @@
-The framenet module is intended to provide linguists and other researchers with easy access to the data stored on FrameNet. The version I've tested with is v1.6, but the code should be stable across versions, assuming the XML markup doesn't change.
+The framenet module is intended to provide linguists and other researchers with easy access to the data stored on FrameNet. The version I've tested with is v1.6, but the code should be stable across other versions, assuming the XML markup doesn't change.
+
+# Getting Started
+
+## FrameNet Data
+
+The FrameNet data can be accessed through a data-dump by [sending a request](https://framenet.icsi.berkeley.edu/fndrupal/framenet_request_data). Once you've unzipped the file, it should look something like:
+
+`fndata-1.6`
+
+(Alternatively, if you're following along in the workshop, you might have obtained the data from a flash drive.)
 
 ## Installation
 
@@ -12,5 +22,21 @@ Then, use _git clone_ to copy the remote repository onto your machine:
 
 If all goes well, you will now have a copy of the _framenet_ module on your computer. The code only relies on the xml library, which is included in most standard Python distributions, so you should be able to run the scripts out of the box.
 
-## Getting Started: First Queries
+## Initialization and Building
 
+The module comes with multiple build scripts. The python command to run the _main.py_ file is not complicated, but the shell/batch scripts make it somewhat easier. 
+
+**Note**: if you want to run the _build.sh_ or _build.bat_ scripts as is, you'll need to move your FrameNet data-dump into the _framenet_ folder you just created with the _git clone_ script. You can do this manually by dragging the _fndata-1.6_ folder into the _framenet _folder, or by using the following bash commands:
+
+`$ cd projects/framenet`
+`$ mv {path}fndata-1.6 .`
+
+(You may need to preface the _mv_ command with the _sudo_ keyword, and then fill in the password prompt.)
+
+Alternatively, you can alter the path specifies in the _build_ files:
+
+`python -i main fndata-1.6/`
+
+Change the last argument to the **full path** of wherever the data is stored on your computer, e.g.:
+
+`python -i main /Users/sean/projects/fndata-1.6/`
