@@ -74,4 +74,7 @@ This new frame object can now be queried to learn basic information about the fr
 `>>> frame.name`  
 `Motion`
 
-Other useful information includes: children, definition, elements, fe_relations, lexicalUnits, name, parents, and relations.
+Other useful information includes: children, definition, elements, fe_relations, lexicalUnits, name, parents, and relations. The "parents" of a frame are the frames it inherits from. In this case "Motion" only inherits from the "Event" frame:
+
+`>>> frame.parents`  
+`['Event']`
