@@ -65,4 +65,6 @@ The build script will open up an interactive Python shell. From here, you have a
 
 The FrameNet object can be used to retrieve information about frames. The most basic command is retrieving a Frame from an input string:
 
-`>>> frame = fn.get_frame("Motion")`
+`>>> frame = fn.get_frame("Motion")
+ >>> frame.id
+     7`
