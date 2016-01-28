@@ -64,7 +64,9 @@ The build script will open up an interactive Python shell. From here, you have a
 * fnb: A "FramenetBuilder" (src.builder) object.
 
 The FrameNet object can be used to retrieve information about frames. The most basic command is retrieving a Frame from an input string:
-
 `>>> frame = fn.get_frame("Motion")`  
+
+This new frame object can now be queried to learn basic information about the frame:
 `>>> frame.id`  
      `7`  
+
