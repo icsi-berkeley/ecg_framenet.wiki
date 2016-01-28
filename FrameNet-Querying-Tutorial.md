@@ -52,3 +52,15 @@ Or, on Windows:
 If you prefer simply running the contents of the script, you can do this as well:
 
 `$ python -i main fndata-1.6/`
+
+## Initial Queries
+
+**Note**: If the purpose of a class or function is unclear, recall that you can use the _help_ function, and the shell will print out documentation I've written for that class, e.g.:
+
+`>>> help(fn)`
+
+The build script will open up an interactive Python shell. From here, you have access to two primary classes:
+* fn: A "FrameNet" (src.framenet) object.
+* fnb: A "FramenetBuilder" (src.builder) object.
+
+The FrameNet object can be used to retrieve Frame objects (src.frame) 
