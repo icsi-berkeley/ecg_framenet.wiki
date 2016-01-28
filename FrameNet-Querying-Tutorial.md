@@ -117,6 +117,10 @@ You can also retrieve a list of frames from a given lexical unit string, such as
 
 `>>> frames = fn.get_frames_from_lu("stream.v")`  
 `>>> len(frames)`  
-`2`
+`2`  
+`>>> frames[0].name`  
+`Fluidic_motion`
+
+
 
 
