@@ -40,3 +40,15 @@ Alternatively, you can alter the path specifies in the _build_ files:
 Change the last argument to the **full path** of wherever the data is stored on your computer, e.g.:
 
 `python -i main /Users/sean/projects/fndata-1.6/`
+
+Once this is done, run the build script:
+
+`sh build.sh`
+
+Or, on Windows:
+
+`START analyzer.bat`
+
+If you prefer simply running the contents of the script, you can do this as well:
+
+`python -i main fndata-1.6/`
