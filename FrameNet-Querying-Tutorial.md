@@ -28,7 +28,7 @@ The module comes with multiple build scripts. The python command to run the _mai
 
 **Note**: if you want to run the _build.sh_ or _build.bat_ scripts as is, you'll need to move your FrameNet data-dump into the _framenet_ folder you just created with the _git clone_ script. You can do this manually by dragging the _fndata-1.6_ folder into the _framenet _folder, or by using the following bash commands:
 
-`$ cd projects/framenet`
+`$ cd projects/framenet`  
 `$ mv {path}fndata-1.6 .`
 
 (You may need to preface the _mv_ command with the _sudo_ keyword, and then fill in the password prompt.)
@@ -65,6 +65,6 @@ The build script will open up an interactive Python shell. From here, you have a
 
 The FrameNet object can be used to retrieve information about frames. The most basic command is retrieving a Frame from an input string:
 
-`>>> frame = fn.get_frame("Motion")`
-`>>> frame.id`
-     `7`
+`>>> frame = fn.get_frame("Motion")`  
+`>>> frame.id`  
+     `7`  
