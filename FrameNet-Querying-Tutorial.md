@@ -88,3 +88,15 @@ The FrameElement object has some useful information of its own, including which 
 
 `>>> fe.excludes`  
 `['Area']`
+
+You can also view the lexical units associated with a frame:
+
+`>>> frame.lexicalUnits`  
+`[move.v, go.v, drift.v, glide.v, ...]`  
+`>>> lu = frame.get_lu("move.v")`  
+`>>> lu.pos`  
+`V`
+
+
+
+[See the documentation in src.frames for more ideas on what information you can gather with an individual Frame object.]
