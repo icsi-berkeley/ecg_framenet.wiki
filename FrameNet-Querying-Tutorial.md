@@ -141,6 +141,7 @@ If we want to look at the valence patterns for a given lu, we can do so:
 ` Frame: Motion: GF: Dep: PT: PP[in], FE: Carrier, total: 1, `  
 ` ....]`  
 
+**Valences**
 Each LU has a field called _individual_valences_ which is bound to a list of Valence objects (src.lexical_units). A valence object contains the following information:
 * Associated frame 
 * GF (Grammatical Function)
@@ -155,4 +156,21 @@ Each LU has a field called _individual_valences_ which is bound to a list of Val
 `>>> v1.annotations[1]`  
 `'It's comfortable and not too restrictive and the box foot gives ample room for your feet to move around freely.'`
 
+**Note**: There may be some inconsistencies between the "total" associated with a valence, and the actual number of available annotations. This is a bug (sometimes due to database errors, sometimes due to the scripts), and I am working on it. Regardless, the annotation data should still prove useful. 
+
+**Frame Element Realizations**
+Each LU also has a list of FE realizations associated with it. A FERealization object (src.lexical_units) contains the following information:
+* Frame
+* Total
+* Lexeme (lu)
+* Valences
+* Frame Element
+* Annotations
+
+The _valences_ field maps onto a list of Valence objects (see above). This is simply an alternative way of accessing and grouping similar underlying data. One of my goals with the module was to capture all the information available in the XML files, and there are many ways of storing and grouping this information.
+
+`>>> lu.fe_realizations`  
+`[Total: 2, lexeme: move.v, fe: Area,`  
+` Total:1, lexeme: move.v, fe: Carrier,`  
+` ...]`
 
