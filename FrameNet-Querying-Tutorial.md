@@ -151,6 +151,6 @@ Each LU has a field called _individual_valences_ which is bound to a list of Val
 `>>> v1.pt`  
 `PP[around]`  
 `>>> v1.annotations[1]`  
-'It's comfortable and not too restrictive and the box foot gives ample room for your feet to move around freely.'
+`'It's comfortable and not too restrictive and the box foot gives ample room for your feet to move around freely.'`
 
 
