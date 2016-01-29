@@ -142,6 +142,11 @@ The initial information gathered about lexical units for a frame is not particul
 
 As the code snippet demonstrates, the function takes as arguments the name of the desired frame, as well as the FrameNet object ("fn"). Now, all of the lexical units for the "Motion" frame (which we've already retrieved and set to the _frame_ variable) will contain useful valence information. 
 
+Additionally, you can access the entire set of valences in a single list directly from the frame:
+
+`>>> len(frame.individual_valences)`  
+`421`
+
 If we want to look at the valence patterns for a given lu, we can do so:
 
 `>>> lu = frame.lexicalUnits[0]`  
