@@ -1,10 +1,12 @@
+@author: Sean Trott <seantrott@icsi.berkeley.edu>
+
 The framenet module is intended to provide linguists and other researchers with easy access to the data stored on FrameNet. The version I've tested with is v1.6, but the code should be stable across other versions, assuming the XML markup doesn't change.
 
 # Getting Started
 
 ## FrameNet Data
 
-The FrameNet data can be accessed through a data-dump by [sending a request](https://framenet.icsi.berkeley.edu/fndrupal/framenet_request_data). Once you've unzipped the file, it should look something like:
+The FrameNet data can be accessed through a data-dump by [sending a request](https://framenet.icsi.berkeley.edu/fndrupal/framenet_request_data). Once you've unzipped the file, it should be a folder that looks something like:
 
 `fndata-1.6`
 
