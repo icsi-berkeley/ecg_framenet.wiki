@@ -142,6 +142,7 @@ If we want to look at the valence patterns for a given lu, we can do so:
 ` ....]`  
 
 **Valences**
+
 Each LU has a field called _individual_valences_ which is bound to a list of Valence objects (src.lexical_units). A valence object contains the following information:
 * Associated frame 
 * GF (Grammatical Function)
@@ -159,6 +160,7 @@ Each LU has a field called _individual_valences_ which is bound to a list of Val
 **Note**: There may be some inconsistencies between the "total" associated with a valence, and the actual number of available annotations. This is a bug (sometimes due to database errors, sometimes due to the scripts), and I am working on it. Regardless, the annotation data should still prove useful. 
 
 **Frame Element Realizations**
+
 Each LU also has a list of FE realizations associated with it. A FERealization object (src.lexical_units) contains the following information:
 * Frame
 * Total
