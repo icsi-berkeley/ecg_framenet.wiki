@@ -103,7 +103,7 @@ You can also view the lexical units associated with a frame:
 
 [See the documentation in src.frames for more ideas on what information you can gather with an individual Frame object.]
 
-### <FrameNet Class> Tools
+### FrameNet Class Tools
 
 The FrameNet object (src.framenet) has some useful tools built in as well. The _help_ documentation contains more info, but below is a list of basic sample queries. Note that these queries could be combined or elaborated on to perform more complex queries.
 
