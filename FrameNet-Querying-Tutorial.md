@@ -212,5 +212,10 @@ Furthermore, there is 1 valence pattern associated with this group realization, 
 * An AVP for the Manner FE
 * An NP PT for the Theme FE
 
+The valence pattern can be further queried to access the individual valences:
+
+`>>> group_fe.valencePatterns[0].valenceUnits[0]`  
+`Frame: Motion, Dep, PT: PP[around], FE: Area`  
+
 
 
