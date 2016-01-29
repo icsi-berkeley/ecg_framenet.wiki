@@ -129,4 +129,19 @@ The initial information gathered about lexical units for a frame is not particul
 
 As the code snippet demonstrates, the function takes as arguments the name of the desired frame, as well as the FrameNet object ("fn"). Now, all of the lexical units for the "Motion" frame (which we've already retrieved and set to the _frame_ variable) will contain useful valence information. 
 
+If we want to look at the valence patterns for a given lu, we can do so:
 
+`>>> lu = frame.lexicalUnits[0]`  
+`>>> lu.name`  
+`move.v`  
+`>>> lu.individual_valences`  
+`[Frame: Motion, GF: Dep, PT: PP[around], FE: Area, total: 2,`  
+` Frame: Motion: GF: Dep: PT: PP[in], FE: Carrier, total: 1, `  
+` ....]`  
+
+Each LU has a field called _individual_valences_ which is bound to a list of Valence objects (src.lexical_units). A valence object contains the following information:
+* Associated frame 
+* GF (Grammatical Function)
+* PT (Phrase Type)
+* FE (Frame Element)
+* Total (# Annotations)
