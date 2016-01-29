@@ -7,7 +7,7 @@ The framenet module is intended to provide linguists and other researchers with 
    * [Installation] (#installation)
    * [Initialization and Building] (#initialization-and-building)
    * [Initial Queries] (#initial-queries)
-   * [Initialization and Building] (#initialization-and-building)
+
 
 # Getting Started
 
