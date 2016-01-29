@@ -176,3 +176,41 @@ The _valences_ field maps onto a list of Valence objects (see above). This is si
 ` Total:1, lexeme: move.v, fe: Carrier,`  
 ` ...]`
 
+You can index into the _valences_ field to view the valences associated with that FE realization. Sometimes, there is only one valence associated with a given FE realization; sometimes, there are many.
+
+`>>> lu.fe_realizations[0].valences`  
+`[Frame: Motion, GF: Dep, PT: PP[around], FE: Area, total: 2]` 
+
+This is the same valence we viewed above, the first element stored in the _individual_valences_ field. Again, there are multiple ways of accessing this information.
+
+**Frame Element Group Realizations** 
+
+This is a representation of multiple frame elements occurring together in a particular piece of data (e.g., "Theme" and "Path"). This object (src.lexical_units) contains:
+* Frame
+* Total
+* Valence Patterns
+* LU
+
+Just as a Frame Element Realization has 1-N associated valences, an FE-Group-Realization can have 1-N associated _valence patterns_. A valence pattern is a set of valences occurring together. Thus, a group realization has a total, which may or may not be the same as the valence pattern's total. 
+
+`>>> group_fe = lu.valences[0]`  
+`>>> group_fe`  
+`Total: 1`  
+`Valence Patterns: [Total: 1`  
+`Valences: [Frame: Motion, GF: Dep, PT: PP[around], FE: Area`  
+`Frame: Motion, GF: Dep, PT: AVP, FE: Manner`  
+`Frame: Motion, GF: Ext, PT: NP, FE: Theme]`  
+`LU: move.v]`  
+
+This is a significant amount of information, but if you look at each part separately, it makes sense. It's saying that there is 1 FE Group realization of the elements:
+* Area
+* Manner
+* Theme
+
+Furthermore, there is 1 valence pattern associated with this group realization, and it contains the following valences:
+* A PP[around] for the Area FE
+* An AVP for the Manner FE
+* An NP PT for the Theme FE
+
+
+
