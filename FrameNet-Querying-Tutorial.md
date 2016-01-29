@@ -7,6 +7,10 @@ The framenet module is intended to provide linguists and other researchers with 
    * [Installation] (#installation)
    * [Initialization and Building] (#initialization-and-building)
    * [Initial Queries] (#initial-queries)
+        * [Individual Frames] (#querying-individual-frames)
+        * [FrameNet Utilities] (#framenet-class-tools)
+        * [Lexical Units] (#lexical-units)
+       
 
 
 # Getting Started
