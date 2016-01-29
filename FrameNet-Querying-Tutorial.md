@@ -145,3 +145,12 @@ Each LU has a field called _individual_valences_ which is bound to a list of Val
 * PT (Phrase Type)
 * FE (Frame Element)
 * Total (# Annotations)
+* Annotations (sentences containing this valence unit)
+
+`>>> v1 = lu.individual_valences[0]`  
+`>>> v1.pt`  
+`PP[around]`  
+`>>> v1.annotations[1]`  
+'It's comfortable and not too restrictive and the box foot gives ample room for your feet to move around freely.'
+
+
