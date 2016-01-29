@@ -121,6 +121,12 @@ You can also retrieve a list of frames from a given lexical unit string, such as
 `>>> frames[0].name`  
 `Fluidic_motion`
 
+### Lexical Units
 
+The initial information gathered about lexical units for a frame is not particularly rich. This is because the LU information is stored in separate XML data, and reading it all in during initialization-time takes too long. Instead, the module provides the option of building more complex _LexicalUnit_ objects using the FrameNetBuilder:
+
+`>>> fnb.build_lus_for_frame("Motion", fn)`
+
+As the code snippet demonstrates, the function takes as arguments the name of the desired frame, as well as the FrameNet object ("fn"). Now, all of the lexical units for the "Motion" frame (which we've already retrieved and set to the _frame_ variable) will contain useful valence information. 
 
 
