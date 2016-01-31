@@ -83,7 +83,7 @@ The FrameNet object can be used to retrieve information about frames. The most b
 
 This new frame object can now be queried to learn basic information about the frame:
 
-`>>> frame.id`  
+`>>> frame.ID`  
      `7`  
 `>>> frame.name`  
 `Motion`
