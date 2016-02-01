@@ -13,7 +13,8 @@ The framenet module is intended to provide linguists and other researchers with 
    * [Summary of Introduction] (#summary-of-introduction)
 * [More Advanced Queries] (#more-advanced-queries)
    * [Using List Comprehensions] (#using-list-comprehensions)
-        * [Valence Patterns] (#valence-patterns)
+        * [Individual Valences] (#individual-valences)
+        * [FE Group Realizations] (#fe-group-realizations)
        
 
 
