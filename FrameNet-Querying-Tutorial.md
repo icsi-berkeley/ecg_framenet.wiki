@@ -4,7 +4,7 @@ The framenet module is intended to provide linguists and other researchers with 
 
 
 ***
-
+* [System Requirements](#system-requirements)
 * [Getting Started](#getting-started)
    * [FrameNet Data] (#framenet-data)
    * [Installation] (#installation)
@@ -21,7 +21,11 @@ The framenet module is intended to provide linguists and other researchers with 
        
 ***
 
+# System Requirements
 
+You should have:
+* A version of the FrameNet data
+* A working installation of Python (2.7+ should work, though I've only done extensive testing with 3)
 
 # Getting Started
 
