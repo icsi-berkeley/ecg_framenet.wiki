@@ -260,7 +260,8 @@ A **Frame** object contains the following fields:
 * List of individual Valences associated with frame: _self.individual_valences_
 * List of FE group realizations: _self.group_realizations_
 * List of FE realizations: _self.fe_realizations_
-**Note**: the last three fields are empty lists, by default, until the lexical units for the frame have been built, using: 
+**Note**: the last three fields are empty lists, by default, until the lexical units for the frame have been built, using:
+ 
 `fnb.build_lus_for_frame("{Frame_name}", fn)`
 
 A **Lexical Unit** object contains the following fields:
