@@ -147,6 +147,11 @@ Additionally, you can access the entire set of valences in a single list directl
 `>>> len(frame.individual_valences)`  
 `421`
 
+You can also view the individual "Frame Element Realizations" (see below) aggregated for a frame, as well as the "Group Frame Element Realizations" (see below):
+
+`>>> frame.fe_realizations`
+`>>> frame.group_realizations` 
+
 If we want to look at the valence patterns for a given lu, we can do so:
 
 `>>> lu = frame.lexicalUnits[0]`  
@@ -172,6 +177,11 @@ Each LU has a field called _individual_valences_ which is bound to a list of Val
 `PP[around]`  
 `>>> v1.annotations[1]`  
 `'It's comfortable and not too restrictive and the box foot gives ample room for your feet to move around freely.'`
+
+Valence objects also have a "lexeme" field:
+
+`>>> v1.lexeme`
+`move.v`
 
 **Note**: There may be some inconsistencies between the "total" associated with a valence, and the actual number of available annotations. This is a bug (sometimes due to database errors, sometimes due to the scripts), and I am working on it. Regardless, the annotation data should still prove useful. 
 
