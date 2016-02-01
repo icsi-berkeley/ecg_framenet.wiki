@@ -26,6 +26,7 @@ The framenet module is intended to provide linguists and other researchers with 
 You should have:
 * A version of the FrameNet data
 * A working installation of Python (2.7+ should work, though I've only done extensive testing with 3)
+* An interactive environment for running Python code (Terminal, Command Prompt, Python notebook, etc.)
 
 # Getting Started
 
