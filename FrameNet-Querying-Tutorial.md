@@ -244,4 +244,32 @@ The valence pattern can be further queried to access the individual valences:
 `Frame: Motion, Dep, PT: PP[around], FE: Area`  
 
 
+### Summary of Introduction
 
+While the documentation and code contains more in-depth descriptions of the functions and aspects of these objects and fields, here is a "cheatsheet" for relevant fields for objects.
+
+A **Frame** object contains the following fields:
+* Name: _self.name_
+* List of Frame Elements: _self.elements_
+* List of lexical units: _self.lexicalUnits_
+* List of frame relations: _self.relations_
+* List of Frame Element relations: _self.fe_relations_
+* Frame definition: _self.definition_
+* ID: _self.ID_
+* List of individual Valences associated with frame: _self.individual_valences_
+* List of FE group realizations: _self.group_realizations_
+* List of FE realizations: _self.fe_realizations_
+**Note**: the last three fields are empty lists, by default, until the lexical units for the frame have been built, using _fnb.build_lus_for_frame("{Frame_name}", fn)_.
+
+A **Lexical Unit** object contains the following fields:
+* POS: _self.pos_
+* Name: _self.name_
+* Frame name: _self.frame_
+* ID: _self.ID_
+* Definition: _self.definition_
+* Group FE Realizations: _self.valences_
+* Semtype (if applicable): _self.semtype_
+* FE Realizations: _self.fe_realizations_
+* Individual valences: _self.individual_valences_
+* Lexeme: _self.lexeme_
+* Annotations: _self.annotations_
