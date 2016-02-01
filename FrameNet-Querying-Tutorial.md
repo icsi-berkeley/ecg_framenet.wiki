@@ -11,7 +11,7 @@ The framenet module is intended to provide linguists and other researchers with 
         * [FrameNet Utilities] (#framenet-class-tools)
         * [Lexical Units] (#lexical-units)
    * [Summary of Introduction] (#summary-of-introduction)
-* [More Advanced Queries] (#more-advanced-queries
+* [More Advanced Queries] (#more-advanced-queries)
    * [Using List Comprehensions] (#using-list-comprehensions)
        
 
