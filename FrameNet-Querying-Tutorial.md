@@ -13,6 +13,7 @@ The framenet module is intended to provide linguists and other researchers with 
    * [Summary of Introduction] (#summary-of-introduction)
 * [More Advanced Queries] (#more-advanced-queries)
    * [Using List Comprehensions] (#using-list-comprehensions)
+        * [Valence Patterns] (#valence-patterns)
        
 
 
@@ -307,3 +308,11 @@ We can compare this against the _children_ of Cause_motion to make sure we're co
 List comprehensions can also be embedded within each other, just as "for-loops" can be embedded normally. Perhaps we are interested in all the frame names of frames that contain the "Interlocutors" Frame Element:
 
 `>>> list_frames = [frame.name for frame in fn.frames if "Interlocutors" in [element.name for element in frame.elements]]`
+
+### Valence Patterns
+
+These list comprehensions are especially useful for querying valence patterns in a given frame (or set of frames). For example, if you're interested in recovering all of the valences with a "DNI" (definite null instantiation) phrase type in a frame, you can use the following list comprehension:
+
+`>>> frame = fn.get_frame("Motion")`  
+`>>> fnb.build_lus_for_frame("Motion", fn)`  
+`>>> dni = [valence for valence in frame.individual_valences if valence.pt=="DNI"]`  
