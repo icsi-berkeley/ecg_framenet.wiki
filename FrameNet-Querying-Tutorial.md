@@ -10,6 +10,7 @@ The framenet module is intended to provide linguists and other researchers with 
         * [Individual Frames] (#querying-individual-frames)
         * [FrameNet Utilities] (#framenet-class-tools)
         * [Lexical Units] (#lexical-units)
+   * [Summary of Introduction] (#summary-of-introduction)
        
 
 
