@@ -334,3 +334,8 @@ If you're interested in which Frame Elements are DNI, you can filter out just th
 `>>> dni_fe`  
 `[Goal, Goal, Source, Area, Area]`
 
+You can use the Python [Counter module](https://docs.python.org/2/library/collections.html#collections.Counter) to count the unique occurrences of each FE:
+
+`>>> from collections import Counter`  
+`>>> Counter(dni_fe)`  
+`Counter(Goal: 2, Area: 2, Source: 1)`
