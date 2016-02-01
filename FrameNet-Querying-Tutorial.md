@@ -323,3 +323,7 @@ You can then inspect the list of DNI valences:
 `Frame: Motion, GF: , PT: DNI, FE: Goal, total: 1`  
 `>>> dni[0].annotations`  
 `[To counter this, the populations moved from their homes on the coast and built settlements inland, out of sight of the raiding parties.]`  
+`>>> dni[4].lexeme`  
+`snake.v`  
+`>>> dni[4].annotations`  
+`[The palm groves were full of brick kilns and trails of black smoke snaked between the trees.]`
