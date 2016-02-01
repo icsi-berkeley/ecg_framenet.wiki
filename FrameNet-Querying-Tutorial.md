@@ -316,3 +316,10 @@ These list comprehensions are especially useful for querying valence patterns in
 `>>> frame = fn.get_frame("Motion")`  
 `>>> fnb.build_lus_for_frame("Motion", fn)`  
 `>>> dni = [valence for valence in frame.individual_valences if valence.pt=="DNI"]`  
+
+You can then inspect the list of DNI valences:
+
+`>>> dni[0]`  
+`Frame: Motion, GF: , PT: DNI, FE: Goal, total: 1`  
+`>>> dni[0].annotations`  
+`[To counter this, the populations moved from their homes on the coast and built settlements inland, out of sight of the raiding parties.]`  
