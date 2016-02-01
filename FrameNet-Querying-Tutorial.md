@@ -327,3 +327,10 @@ You can then inspect the list of DNI valences:
 `snake.v`  
 `>>> dni[4].annotations`  
 `[The palm groves were full of brick kilns and trails of black smoke snaked between the trees.]`
+
+If you're interested in which Frame Elements are DNI, you can filter out just that information as well:
+
+`>>> dni_fe = [v.fe for v in dni]`   
+`>>> dni_fe`  
+`[Goal, Goal, Source, Area, Area]`
+
