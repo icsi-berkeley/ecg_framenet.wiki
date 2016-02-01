@@ -247,7 +247,7 @@ The valence pattern can be further queried to access the individual valences:
 
 ### Summary of Introduction
 
-While the documentation and code contains more in-depth descriptions of the functions and aspects of these objects and fields, here is a "cheatsheet" for relevant fields for objects.
+While the documentation and code contain more in-depth descriptions of the functions and aspects of these objects and fields, here is a "cheat sheet" for relevant fields of Frames and Lexical Units, which will probably be the primary "objects" of interest.
 
 A **Frame** object contains the following fields:
 * Name: _self.name_
