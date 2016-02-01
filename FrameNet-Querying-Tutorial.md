@@ -309,7 +309,7 @@ List comprehensions can also be embedded within each other, just as "for-loops" 
 
 `>>> list_frames = [frame.name for frame in fn.frames if "Interlocutors" in [element.name for element in frame.elements]]`
 
-### Valence Patterns
+### Individual Valences
 
 These list comprehensions are especially useful for querying valence patterns in a given frame (or set of frames). For example, if you're interested in recovering all of the valences with a "DNI" (definite null instantiation) phrase type in a frame, you can use the following list comprehension:
 
@@ -339,3 +339,19 @@ You can use the Python [Counter module](https://docs.python.org/2/library/collec
 `>>> from collections import Counter`  
 `>>> Counter(dni_fe)`  
 `Counter(Goal: 2, Area: 2, Source: 1)`
+
+### FE Group Realizations
+
+If you're interested in FE Group Realizations - data on which frame elements show up together in which constructional patterns - you can also use list comprehensions to extract relevant information. For example, if you're interested in FE Group Realizations containing both the "Theme" and "Path" elements in the "Motion" frame, you can query the _group_realizations_ field:
+
+`>>> frame = fn.get_frame("Motion")`  
+`>>> fnb.build_lus_for_frame("Motion", fn)`  
+`>>> theme_path = [r for r in frame.group_realizations if set(['Theme', 'Path']).issubset(r.elements)]`  
+`>>> theme_path[0].elements`  
+`[Carrier, Manner, Path, Theme]`  
+`>>> theme_path[0].annotations`  
+`In the garden the leaves shone in the sunlight, and the flowers moved gently in the summer wind.`  
+
+(Path, in the annotation above, is classified as an "indefinite null instantiation".)
+
+
