@@ -11,6 +11,8 @@ The framenet module is intended to provide linguists and other researchers with 
         * [FrameNet Utilities] (#framenet-class-tools)
         * [Lexical Units] (#lexical-units)
    * [Summary of Introduction] (#summary-of-introduction)
+* [More Advanced Queries] (#more-advanced-queries
+   * [Using List Comprehensions] (#using-list-comprehensions)
        
 
 
@@ -254,6 +256,8 @@ A **Frame** object contains the following fields:
 * List of Frame Elements: _self.elements_
 * List of lexical units: _self.lexicalUnits_
 * List of frame relations: _self.relations_
+* Children: _self.children_
+* Parents: _self.parents_
 * List of Frame Element relations: _self.fe_relations_
 * Frame definition: _self.definition_
 * ID: _self.ID_
@@ -276,3 +280,30 @@ A **Lexical Unit** object contains the following fields:
 * Individual valences: _self.individual_valences_
 * Lexeme: _self.lexeme_
 * Annotations: _self.annotations_
+
+# More Advanced Queries
+
+While the built-in methods and classes provide useful tools for querying FrameNet data, combining these methods with some relatively simple Python tools will greatly enhance their effectiveness. I have included a number of built-in scripts (scripts.py), many of which can be modified or used as a base for expanding more functions and manipulations of the data.
+
+## Using List Comprehensions
+
+A particularly useful tool in Python is the [list comprehension](http://www.secnetix.de/olli/Python/list_comprehensions.hawk). This is a way to define and construct a list or set of data-points in a single line of code. The link provided gives excellent examples of everyday applications of the list comprehension.
+
+A list comprehension could be used for something as simple as collecting all the frames that inherit directly from "Cause_motion" (note that this could also be done by accessing the _children_ field of the Cause_motion frame):
+
+`>>> inherit = [frame for frame in fn.frames if "Cause_motion" in frame.parents]`
+
+Note that if all you want are the frame names, as opposed to the objects, you can store that data-point instead:
+
+`>>> inherit = [frame.name for frame in fn.frames if "Cause_motion" in frame.parents]`  
+`>>> inherit`  
+`[Cause_fluidic_motion, Passing, Shoot_projectiles]`
+
+We can compare this against the _children_ of Cause_motion to make sure we're correct:
+
+`>>> fn.get_frame("Cause_motion").children`  
+`[Cause_fluidic_motion, Passing, Shoot_projectiles]`
+
+List comprehensions can also be embedded within each other, just as "for-loops" can be embedded normally. Perhaps we are interested in all the frame names of frames that contain the "Interlocutors" Frame Element:
+
+`>>> list_frames = [frame.name for frame in fn.frames if "Interlocutors" in [element.name for element in frame.elements]]`
