@@ -13,11 +13,13 @@ The framenet module is intended to provide linguists and other researchers with 
         * [Individual Frames] (#querying-individual-frames)
         * [FrameNet Utilities] (#framenet-class-tools)
         * [Lexical Units] (#lexical-units)
+        * [Annotations] (#annotations)
    * [Summary of Introduction] (#summary-of-introduction)
 * [More Advanced Queries] (#more-advanced-queries)
    * [Using List Comprehensions] (#using-list-comprehensions)
         * [Individual Valences] (#individual-valences)
         * [FE Group Realizations] (#fe-group-realizations)
+* [Annotations and Valences for all Frames] (#annotations-and-valences-for-all-frames)
        
 ***
 
@@ -198,8 +200,6 @@ Valence objects also have a "lexeme" field:
 `>>> v1.lexeme`
 `move.v`
 
-**Note**: There may be some inconsistencies between the "total" associated with a valence, and the actual number of available annotations. This is a bug (sometimes due to database errors, sometimes due to the scripts), and I am working on it. Regardless, the annotation data should still prove useful. 
-
 **Frame Element Realizations**
 
 Each LU also has a list of FE realizations associated with it. A FERealization object (src.lexical_units) contains the following information:
@@ -258,6 +258,19 @@ The valence pattern can be further queried to access the individual valences:
 `>>> group_fe.valencePatterns[0].valenceUnits[0]`  
 `Frame: Motion, Dep, PT: PP[around], FE: Area`  
 
+**Annotations**
+
+The `Annotation` object now also contains mappings from each excerpt of text to the corresponding valence pattern. Annotations can be accessed from the `Frame` object:
+
+`>>> frame = fn.get_frame("Ingestion")`  
+`>>> fnb.build_lus_for_frame("Ingestion", fn)`  
+`>>> frame.annotations[0]`  
+`In Madagascar, geckos lap nectar from palm flowers.`
+
+To see the mappings from text to valence pattern, see below:
+
+`>>> frame.annotations[0].text_to_valence`  
+`{'from palm flowers': [FE: Source, PT: PP[from], GF: Dep], 'nectar': [FE: Ingestibles, PT: NP, GF: Obj], 'geckos': [FE: Ingestor, PT: NP, GF: Ext]`
 
 ### Summary of Introduction
 
@@ -276,7 +289,8 @@ A **Frame** object contains the following fields:
 * List of individual Valences associated with frame: _self.individual_valences_
 * List of FE group realizations: _self.group_realizations_
 * List of FE realizations: _self.fe_realizations_
-**Note**: the last three fields are empty lists, by default, until the lexical units for the frame have been built, using:
+* List of annotations: _self.annotations_
+**Note**: the last four fields are empty lists, by default, until the lexical units for the frame have been built, using:
  
 `fnb.build_lus_for_frame("{Frame_name}", fn)`
 
@@ -365,4 +379,11 @@ If you're interested in FE Group Realizations - data on which frame elements sho
 
 (Path, in the annotation above, is classified as an "indefinite null instantiation".)
 
+# Annotations and Valences for all Frames
 
+If you'd like to view and query annotation and valence data across all FrameNet frames, you can simply use the `build_lus_for_frame` function on each frame:
+
+`for frame in fn.frames:`  
+`   fnb.build_lus_for_frame(frame.name, fn)`
+
+This takes some more time (~5-10 minutes), but afterwards, you'll have access to all of the frame exemplar annotation data, which you can use to make interesting queries.
