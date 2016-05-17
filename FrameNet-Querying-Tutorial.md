@@ -258,7 +258,7 @@ The valence pattern can be further queried to access the individual valences:
 `>>> group_fe.valencePatterns[0].valenceUnits[0]`  
 `Frame: Motion, Dep, PT: PP[around], FE: Area`  
 
-**Annotations**
+### Annotations
 
 The `Annotation` object now also contains mappings from each excerpt of text to the corresponding valence pattern. Annotations can be accessed from the `Frame` object:
 
